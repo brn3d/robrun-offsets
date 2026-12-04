@@ -1,12 +1,12 @@
 {
   "Game": "Rob Run",
-  "Dumped At": "2026-12-03 15:38",
+  "Dumped At": "2026-12-04 14:00",
   "Dumped With": "Il2CppDumper",
   "Dumper Version": "3.2.1",
   "Total Offsets": 327,
   "Offsets": {
     "battle_model_ti": {
-      "value": "0x82618B8",
+      "value": "0x8265610",
       "note": "Game.Battle.BattleModel_TypeInfo"
     },
     "battle_entities": {
@@ -154,7 +154,7 @@
       "note": "ShotInterpolationModel._lookDirection"
     },
     "weapon_descs_ti": {
-      "value": "0x8239020",
+      "value": "0x823D250",
       "note": "WeaponDescriptions_TypeInfo"
     },
     "weapon_shot_cd": {
@@ -278,7 +278,7 @@
       "note": "BasePrimitiveData<T>._value"
     },
     "updater_ti": {
-      "value": "0x825DFE0",
+      "value": "0x8261D30",
       "note": "BattleEntitiesUpdater_TypeInfo"
     },
     "updater_battle": {
@@ -374,7 +374,7 @@
       "note": "SetMovementModel.X"
     },
     "cmcore_ti": {
-      "value": "0x81EC138",
+      "value": "0x81F00C8",
       "note": "CinemachineCore_TypeInfo"
     },
     "il2_statics": {
@@ -406,11 +406,11 @@
       "note": "Camera.m_VerticalFOV (native)"
     },
     "item_desc_ti": {
-      "value": "0x828BF28",
+      "value": "0x82904C0",
       "note": "InventoryItemDescriptions_TypeInfo"
     },
     "slot_ti": {
-      "value": "0x828FD48",
+      "value": "0x82942E8",
       "note": "InventorySlot_TypeInfo"
     },
     "desc_type": {
@@ -1094,7 +1094,7 @@
       "note": "Dictionary<TKey,TValue>._buckets"
     },
     "cham_ti": {
-      "value": "0x81FE958",
+      "value": "0x8202C20",
       "note": "UnityEngine.Rendering.Universal.RenderingUtils_TypeInfo"
     },
     "cham_mat": {
@@ -1102,7 +1102,7 @@
       "note": "RenderingUtils.s_ErrorMaterial"
     },
     "cham_shared": {
-      "value": "0x6280C70",
+      "value": "0x627F530",
       "note": "UnityEngine.Renderer.set_sharedMaterial"
     },
     "cham_beard": {
@@ -1126,191 +1126,191 @@
       "note": "CharacterCustomizationView._customizationColorModel"
     },
     "cham_mat_ti": {
-      "value": "0x81F4B18",
+      "value": "0x81F9110",
       "note": "UnityEngine.Material_TypeInfo"
     },
     "cham_skin_ti": {
-      "value": "0x826C400",
+      "value": "0x8270B00",
       "note": "UnityEngine.SkinnedMeshRenderer_TypeInfo"
     },
     "cham_mesh_ti": {
-      "value": "0x81FD3E0",
+      "value": "0x82019E0",
       "note": "UnityEngine.MeshRenderer_TypeInfo"
     },
     "cham_sex_ti": {
-      "value": "0x8258EA0",
+      "value": "0x825CBF0",
       "note": "Game.Battle.EntityModel.BattleCharacter.BattleCharacterSexEntityViewUpdater_TypeInfo"
     },
     "cham_res_ti": {
-      "value": "0x820C418",
+      "value": "0x82106D8",
       "note": "UnityEngine.ResourcesAPI_TypeInfo"
     },
     "rend_get_mats": {
-      "value": "0x627FE70",
+      "value": "0x627E730",
       "note": "UnityEngine.Renderer.get_materials"
     },
     "rend_set_mats": {
-      "value": "0x62824A0",
+      "value": "0x6280D60",
       "note": "UnityEngine.Renderer.set_materials"
     },
     "rend_set_shared": {
-      "value": "0x6280C70",
+      "value": "0x627F530",
       "note": "UnityEngine.Renderer.set_sharedMaterial"
     },
     "mat_set_color": {
-      "value": "0x62A1D10",
+      "value": "0x62A05D0",
       "note": "UnityEngine.Material.set_color"
     },
     "mat_set_shader": {
-      "value": "0x62A2650",
+      "value": "0x62A0F10",
       "note": "UnityEngine.Material.set_shader"
     },
     "shader_find": {
-      "value": "0x62852D0",
+      "value": "0x6283B90",
       "note": "UnityEngine.Shader.Find"
     },
     "mat_get_shader": {
-      "value": "0x62A1C50",
+      "value": "0x62A0510",
       "note": "UnityEngine.Material.get_shader"
     },
     "mat_set_int": {
-      "value": "0x629EBC0",
+      "value": "0x629D480",
       "note": "UnityEngine.Material.SetInt"
     },
     "mat_set_color_name": {
-      "value": "0x629DCF0",
+      "value": "0x629C5B0",
       "note": "UnityEngine.Material.SetColor"
     },
     "rend_bounds": {
-      "value": "0x6281220",
+      "value": "0x627FAE0",
       "note": "UnityEngine.Renderer.get_bounds"
     },
     "rend_enabled": {
-      "value": "0x6281300",
+      "value": "0x627FBC0",
       "note": "UnityEngine.Renderer.get_enabled"
     },
     "skin_bake": {
-      "value": "0x62B8360",
+      "value": "0x62B6C20",
       "note": "UnityEngine.SkinnedMeshRenderer.BakeMesh"
     },
     "skin_root": {
-      "value": "0x62B8FC0",
+      "value": "0x62B7880",
       "note": "UnityEngine.SkinnedMeshRenderer.get_rootBone"
     },
     "mesh_ctor": {
-      "value": "0x62B61C0",
+      "value": "0x62B4A80",
       "note": "UnityEngine.Mesh..ctor"
     },
     "mesh_readable": {
-      "value": "0x62B69C0",
+      "value": "0x62B5280",
       "note": "UnityEngine.Mesh.get_isReadable"
     },
     "mesh_vcount": {
-      "value": "0x62B7020",
+      "value": "0x62B58E0",
       "note": "UnityEngine.Mesh.get_vertexCount"
     },
     "mesh_vstride": {
-      "value": "0x62ACF50",
+      "value": "0x62AB810",
       "note": "UnityEngine.Mesh.GetVertexBufferStride"
     },
     "mesh_vptr": {
-      "value": "0x62AA870",
+      "value": "0x62A9130",
       "note": "UnityEngine.Mesh.GetNativeVertexBufferPtr"
     },
     "mesh_iptr": {
-      "value": "0x62AA7B0",
+      "value": "0x62A9070",
       "note": "UnityEngine.Mesh.GetNativeIndexBufferPtr"
     },
     "mesh_iformat": {
-      "value": "0x62B6880",
+      "value": "0x62B5140",
       "note": "UnityEngine.Mesh.get_indexFormat"
     },
     "mesh_icount": {
-      "value": "0x62A8B30",
+      "value": "0x62A73F0",
       "note": "UnityEngine.Mesh.GetIndexCount"
     },
     "comp_transform": {
-      "value": "0x62EC390",
+      "value": "0x62EAC50",
       "note": "UnityEngine.Component.get_transform"
     },
     "trs_matrix": {
-      "value": "0x633F140",
+      "value": "0x633DA00",
       "note": "UnityEngine.Transform.get_localToWorldMatrix"
     },
     "cham_ctor": {
-      "value": "0x62A0F30",
+      "value": "0x629F7F0",
       "note": "UnityEngine.Material..ctor(Shader)"
     },
     "cham_queue": {
-      "value": "0x62A2550",
+      "value": "0x62A0E10",
       "note": "UnityEngine.Material.set_renderQueue"
     },
     "look_skip": {
-      "value": "0xAA0686",
+      "value": "0xAA00B6",
       "note": "LookInputUpdater.Update (patch site)"
     },
     "shot_store_manual": {
-      "value": "0xAA07ED",
+      "value": "0xAA021D",
       "note": "ManualShotInputUpdater.SetInput (patch site)"
     },
     "shot_store_auto": {
-      "value": "0xA91AB7",
+      "value": "0xA914E7",
       "note": "AutomaticShotInputUpdater.SetInput (patch site)"
     },
     "shot_cur_xy_manual": {
-      "value": "0xAA07B0",
+      "value": "0xAA01E0",
       "note": "ManualShotInputUpdater.SetInput (patch site)"
     },
     "shot_cur_z_manual": {
-      "value": "0xAA07B9",
+      "value": "0xAA01E9",
       "note": "ManualShotInputUpdater.SetInput (patch site)"
     },
     "shot_prev_xy_manual": {
-      "value": "0xAA07C2",
+      "value": "0xAA01F2",
       "note": "ManualShotInputUpdater.SetInput (patch site)"
     },
     "shot_prev_z_manual": {
-      "value": "0xAA07CB",
+      "value": "0xAA01FB",
       "note": "ManualShotInputUpdater.SetInput (patch site)"
     },
     "shot_cur_xy_auto": {
-      "value": "0xA91A71",
+      "value": "0xA914A1",
       "note": "AutomaticShotInputUpdater.SetInput (patch site)"
     },
     "shot_cur_z_auto": {
-      "value": "0xA91A7A",
+      "value": "0xA914AA",
       "note": "AutomaticShotInputUpdater.SetInput (patch site)"
     },
     "shot_prev_xy_auto": {
-      "value": "0xA91A83",
+      "value": "0xA914B3",
       "note": "AutomaticShotInputUpdater.SetInput (patch site)"
     },
     "shot_prev_z_auto": {
-      "value": "0xA91A8C",
+      "value": "0xA914BC",
       "note": "AutomaticShotInputUpdater.SetInput (patch site)"
     },
     "spread_fn": {
-      "value": "0x436C490",
+      "value": "0x436A240",
       "note": "Models.Systems.ShotArgsSystem.ApplySpreadToShotDirection"
     },
     "spread_mul_x": {
-      "value": "0x436C624",
+      "value": "0x436A3D4",
       "note": "ApplySpreadToShotDirection+0x194 (sx *= spread)"
     },
     "spread_mul_y": {
-      "value": "0x436C652",
+      "value": "0x436A402",
       "note": "ApplySpreadToShotDirection+0x1C2 (sy *= spread)"
     },
     "recoil_upd": {
-      "value": "0xB2F6B0",
+      "value": "0xB2F0E0",
       "note": "SpriteRecoilModelUpdater.Update"
     },
     "cham_upd": {
-      "value": "0x93E650",
+      "value": "0x93DFF0",
       "note": "BattleEntitiesUpdater.Update"
     },
     "cham_custom": {
-      "value": "0x3673DD0",
+      "value": "0x364D770",
       "note": "CharacterCustomizationView.Customize"
     }
   }
